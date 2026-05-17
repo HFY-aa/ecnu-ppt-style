@@ -1,0 +1,3 @@
+display_name: ECNU PPT Style
+short_description: 用华东师范大学模板风格生成正式、克制的高校汇报 PPT
+default_prompt: 使用内置 ECNU 模板，按华东师范大学 PPT 风格生成或改写演示文稿；优先复用模板，不要从空白页重新发明版式。
